@@ -45,6 +45,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -223,6 +224,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -314,6 +316,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -322,4 +325,16 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
