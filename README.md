@@ -138,6 +138,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0062-unique-paths) |
 | [0202-happy-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0258-add-digits) |
@@ -152,6 +153,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0062-unique-paths) |
 | [0509-fibonacci-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -346,4 +348,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
