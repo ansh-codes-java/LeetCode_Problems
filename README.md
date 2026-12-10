@@ -35,6 +35,7 @@
 | [0054-spiral-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0074-search-a-2d-matrix) |
 | [0118-pascals-triangle](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0119-pascals-triangle-ii) |
 | [0162-find-peak-element](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0162-find-peak-element) |
 | [0204-count-primes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
@@ -167,6 +168,7 @@
 | [0053-maximum-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0119-pascals-triangle-ii) |
 | [0509-fibonacci-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
