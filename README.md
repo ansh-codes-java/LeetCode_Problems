@@ -33,6 +33,7 @@
 | [0048-rotate-image](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0074-search-a-2d-matrix) |
 | [0118-pascals-triangle](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0119-pascals-triangle-ii) |
@@ -197,6 +198,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0202-happy-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0202-happy-number) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
@@ -333,6 +335,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0867-transpose-matrix) |
