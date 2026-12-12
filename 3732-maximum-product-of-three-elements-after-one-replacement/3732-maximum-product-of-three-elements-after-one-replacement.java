@@ -1,14 +1,16 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        PriorityQueue<Integer> pq = new PriorityQueue<>();
+        long a = 0; 
+        long b = 0;
         for(int ele : nums){
-            pq.add(Math.abs(ele));
-            if(pq.size()>2) pq.remove();
+            if(Math.abs(ele)>a){
+                b=a;
+                a=Math.abs(ele);
+            }
+            else if(Math.abs(ele)>b){
+                b=Math.abs(ele);
+            }
         }
-        long ans = 1;
-        ans*=pq.remove();
-        ans*=pq.remove();
-        ans*=100000;
-        return ans;
+        return 100000L*a*b;
     }
 }
