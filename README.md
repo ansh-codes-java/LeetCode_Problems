@@ -70,6 +70,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -198,6 +199,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2295-replace-elements-in-an-array) |
+| [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3360-stone-removal-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Number Theory
@@ -241,6 +243,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -345,6 +348,7 @@
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
 |  |
@@ -356,6 +360,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0867-transpose-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 ## Breadth-First Search
 |  |
 | ------- |
