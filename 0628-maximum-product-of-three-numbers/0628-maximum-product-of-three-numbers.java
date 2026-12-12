@@ -7,8 +7,6 @@ class Solution {
         int min1 = Integer.MAX_VALUE;
         int min2 = Integer.MAX_VALUE;
 
-        Arrays.sort(nums);
-
         for (int ele : nums) {
             if (ele > max3) {
                 max1 = max2;
