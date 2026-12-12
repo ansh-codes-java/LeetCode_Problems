@@ -51,6 +51,7 @@
 | [0287-find-the-duplicate-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
 | [0503-next-greater-element-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0503-next-greater-element-ii) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0867-transpose-matrix) |
@@ -168,6 +169,7 @@
 | [0258-add-digits](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0263-ugly-number) |
 | [0509-fibonacci-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0509-fibonacci-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -233,6 +235,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0075-sort-colors) |
+| [0628-maximum-product-of-three-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
