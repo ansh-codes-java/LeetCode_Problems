@@ -1,17 +1,13 @@
 class Solution {
     public long maxProduct(int[] nums) {
         PriorityQueue<Integer> pq = new PriorityQueue<>();
-        int negcnt = 0;
-        int k = 3;
         for(int ele : nums){
             pq.add(Math.abs(ele));
-            if(pq.size()>k-1) pq.remove();
+            if(pq.size()>2) pq.remove();
         }
         long ans = 1;
-        for(int ele : pq){
-            if(ele<0) negcnt++;
-            ans*=ele;
-        }
+        ans*=pq.remove();
+        ans*=pq.remove();
         ans*=100000;
         return ans;
     }
