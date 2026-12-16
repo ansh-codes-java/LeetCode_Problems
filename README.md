@@ -13,6 +13,7 @@
 | [0541-reverse-string-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0541-reverse-string-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2460-apply-operations-to-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2460-apply-operations-to-an-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## String
@@ -73,6 +74,7 @@
 | [2256-minimum-average-difference](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
+| [2460-apply-operations-to-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2460-apply-operations-to-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -207,6 +209,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2295-replace-elements-in-an-array) |
+| [2460-apply-operations-to-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2460-apply-operations-to-an-array) |
 | [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3360-stone-removal-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
