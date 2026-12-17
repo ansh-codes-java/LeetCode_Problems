@@ -6,9 +6,12 @@ class Solution {
     }
     public void moveZeroes(int[] nums) {
         int n = nums.length-1;
+        
         for(int i=0; i<n; i++){
+            int swapcnt = 0;
             for(int j=0; j<n-i; j++){
                 if(nums[j]==0) swap(j,j+1,nums);
+                swapcnt++;
             }
         }
     }
