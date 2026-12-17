@@ -13,6 +13,7 @@ class Solution {
                 if(nums[j]==0) swap(j,j+1,nums);
                 swapcnt++;
             }
+            if(swapcnt == 0) break;
         }
     }
     // public void moveZeroes(int[] nums) {
