@@ -1,18 +1,23 @@
 class Solution {
     public int[] arrayRankTransform(int[] arr) {
-        HashMap<Integer,Integer> map = new HashMap<>();
         int[] nums = arr.clone();
         Arrays.sort(nums);
-        int i = 1;
-        for(int ele : nums){
-            if(!map.containsKey(ele)){
-                map.put(ele,i);
-                i++;
-            }    
+
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        int rank = 1;
+
+        for (int ele : nums) {
+            if (!map.containsKey(ele)) {
+                map.put(ele, rank);
+                rank++;
+            }
         }
-        for(int j=0; j<nums.length; j++){
-            arr[j]=map.get(arr[j]);
+
+        for (int i = 0; i < arr.length; i++) {
+            arr[i] = map.get(arr[i]);
         }
+
         return arr;
     }
 }
