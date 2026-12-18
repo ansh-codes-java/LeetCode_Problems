@@ -60,6 +60,7 @@
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0867-transpose-matrix) |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -253,6 +254,7 @@
 | [0075-sort-colors](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0075-sort-colors) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -345,6 +347,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0053-maximum-subarray) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
 ## Data Stream
 |  |
 | ------- |
@@ -364,6 +367,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -427,4 +431,20 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0075-sort-colors) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
