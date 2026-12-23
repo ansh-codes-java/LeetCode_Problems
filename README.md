@@ -59,6 +59,7 @@
 | [0283-move-zeroes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
+| [0410-split-array-largest-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [0503-next-greater-element-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0503-next-greater-element-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
@@ -181,6 +182,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
+| [0410-split-array-largest-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1991-find-the-middle-index-in-array) |
@@ -212,6 +214,7 @@
 | [0062-unique-paths](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0119-pascals-triangle-ii) |
+| [0410-split-array-largest-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -263,6 +266,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -354,6 +358,7 @@
 | [0162-find-peak-element](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
+| [0410-split-array-largest-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2089-find-target-indices-after-sorting-array) |
