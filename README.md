@@ -192,6 +192,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0069-sqrtx) |
