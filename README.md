@@ -187,6 +187,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2256-minimum-average-difference](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
+| [2485-find-the-pivot-integer](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2485-find-the-pivot-integer) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Math
@@ -205,6 +206,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2485-find-the-pivot-integer](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2485-find-the-pivot-integer) |
 | [3360-stone-removal-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
