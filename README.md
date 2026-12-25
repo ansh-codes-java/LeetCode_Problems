@@ -204,6 +204,7 @@
 | [0263-ugly-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0263-ugly-number) |
 | [0509-fibonacci-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -321,6 +322,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0200-number-of-islands](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
@@ -374,6 +376,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -423,6 +426,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0200-number-of-islands) |
+| [0672-bulb-switcher-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
