@@ -93,6 +93,7 @@
 | [2301-match-substring-after-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [2460-apply-operations-to-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2460-apply-operations-to-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2643-row-with-maximum-ones](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2643-row-with-maximum-ones) |
 | [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -435,6 +436,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0867-transpose-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2643-row-with-maximum-ones](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2643-row-with-maximum-ones) |
 | [2679-sum-in-a-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2679-sum-in-a-matrix) |
 ## Breadth-First Search
 |  |
