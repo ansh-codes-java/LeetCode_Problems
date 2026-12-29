@@ -2,18 +2,15 @@ class Solution {
     public boolean isValidBanana(int[] piles, long banana, int h){
         int n = piles.length;
 
-        long hours = 0;
+        long actualHours = 0;
         for(int i=0; i<n; i++){
-            if(piles[i]<=banana){
-                hours++;
-            }
-            else{
-                hours+=((long)piles[i]+banana-1)/banana;
-            }
+            actualHours+=piles[i]/banana;
 
-            if(hours>h) return false;
+            if(piles[i]%banana != 0){
+                actualHours++;
+            }
         }
-        return true;
+        return actualHours <= h;
     }
     public int minEatingSpeed(int[] piles, int h) {
         int n = piles.length;
@@ -34,4 +31,20 @@ class Solution {
         }
         return (int)ans;
     }
+    /*public boolean isValidBanana(int[] piles, long banana, int h){
+        int n = piles.length;
+
+        long hours = 0;
+        for(int i=0; i<n; i++){
+            if(piles[i]<=banana){
+                hours++;
+            }
+            else{
+                hours+=((long)piles[i]+banana-1)/banana;
+            }
+
+            if(hours>h) return false;
+        }
+        return true;
+    }*/
 }
