@@ -69,6 +69,7 @@
 | [0704-binary-search](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0867-transpose-matrix) |
+| [0875-koko-eating-bananas](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0989-add-to-array-form-of-integer) |
@@ -382,6 +383,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0875-koko-eating-bananas](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0875-koko-eating-bananas) |
 | [1552-magnetic-force-between-two-balls](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2187-minimum-time-to-complete-trips) |
