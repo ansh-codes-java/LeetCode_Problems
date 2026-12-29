@@ -89,6 +89,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2187-minimum-time-to-complete-trips](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2187-minimum-time-to-complete-trips) |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
@@ -387,6 +388,7 @@
 | [1552-magnetic-force-between-two-balls](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2187-minimum-time-to-complete-trips) |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [3934-smallest-unique-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
 |  |
