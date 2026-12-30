@@ -26,6 +26,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -84,6 +85,7 @@
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1991-find-the-middle-index-in-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2104-sum-of-subarray-ranges) |
@@ -273,6 +275,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -512,6 +515,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Li Chao Tree
 |  |
