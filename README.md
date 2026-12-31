@@ -12,6 +12,7 @@
 | [0283-move-zeroes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0541-reverse-string-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0567-permutation-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -25,6 +26,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0459-repeated-substring-pattern) |
 | [0541-reverse-string-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -159,6 +161,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0567-permutation-in-string) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -276,6 +279,7 @@
 | [0001-two-sum](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0202-happy-number](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0202-happy-number) |
+| [0567-permutation-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1331-rank-transform-of-an-array) |
