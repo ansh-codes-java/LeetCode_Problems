@@ -1,5 +1,12 @@
 class Solution {
     public char findTheDifference(String s, String t) {
+        int XOR = 0;
+        for(char ch : s.toCharArray()) XOR^=ch;
+        for(char ch : t.toCharArray()) XOR^=ch;
+
+        return (char)XOR;
+    }
+    /*public char findTheDifference(String s, String t) {
         int sum_s = 0;
         
         for(char ch : s.toCharArray()) sum_s+=ch;
@@ -10,6 +17,7 @@ class Solution {
 
         return (char)(sum_t-sum_s);
     }
+    */
     /*public char findTheDifference(String s, String t) {
         int[] freq = new int[26];
         char ans = 'a';
