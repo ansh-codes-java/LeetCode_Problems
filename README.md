@@ -30,6 +30,7 @@
 | [0459-repeated-substring-pattern](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0459-repeated-substring-pattern) |
 | [0541-reverse-string-ii](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0567-permutation-in-string) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -82,6 +83,7 @@
 | [0907-sum-of-subarray-minimums](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0989-add-to-array-form-of-integer) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -285,6 +287,7 @@
 | [0389-find-the-difference](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0389-find-the-difference) |
 | [0567-permutation-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0645-set-mismatch) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
@@ -532,6 +535,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0912-sort-an-array) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Li Chao Tree
