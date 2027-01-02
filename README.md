@@ -40,6 +40,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2264-largest-3-same-digit-number-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2264-largest-3-same-digit-number-in-string) |
 | [2301-match-substring-after-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/3331-find-subtree-sizes-after-changes) |
