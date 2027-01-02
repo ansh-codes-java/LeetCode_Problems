@@ -1,5 +1,22 @@
 class Solution {
     public String largestGoodInteger(String num) {
+        int i = 1;
+        char maxChar = ' ';
+        while(i < num.length()-1){
+            char prev = num.charAt(i-1);
+            char curr = num.charAt(i);
+            char next = num.charAt(i+1);
+            if(prev  == curr && curr == next){
+                if(maxChar < curr){
+                    maxChar = curr;
+                }
+            }
+            i++;
+        }
+        if(maxChar != ' ') return new String(new char[]{maxChar,maxChar,maxChar});
+        return "";
+    }
+    /*public String largestGoodInteger(String num) {
         int i = 0;
         int ans = -1;
         while(i<num.length()){
@@ -21,5 +38,5 @@ class Solution {
         }
         
         return "";
-    }
+    }*/
 }
