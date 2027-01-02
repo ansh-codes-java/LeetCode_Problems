@@ -32,6 +32,7 @@
 | [0567-permutation-in-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/0567-permutation-in-string) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -291,6 +292,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ansh-codes-java/LeetCode_Problems/tree/master/2301-match-substring-after-replacement) |
